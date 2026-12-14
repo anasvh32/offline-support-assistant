@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "title": "Internet problem",
+        "description": "I cannot connect to the internet.",
+        "status": "Open"
+    },
+    {
+        "id": 2,
+        "title": "Password problem",
+        "description": "I cannot reset my password.",
+        "status": "Open"
+    },
+    {
+        "id": 3,
+        "title": "Login problem",
+        "description": "I cannot log in to my account.",
+        "status": "Open"
+    }
+]

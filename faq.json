@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "question": "What is Python?",
+        "answer": "Python is a high-level programming language.",
+        "keywords": ["python", "programming", "language"]
+    },
+    {
+        "id": 2,
+        "question": "What is a variable?",
+        "answer": "A variable stores data in a program.",
+        "keywords": ["variable", "data", "store"]
+    },
+    {
+        "id": 3,
+        "question": "What is a function?",
+        "answer": "A function is a reusable block of code.",
+        "keywords": ["function", "code", "reuse"]
+    },
+    {
+        "id": 4,
+        "question": "What is a list in Python?",
+        "answer": "A list stores multiple items in one variable.",
+        "keywords": ["list", "items", "collection"]
+    },
+    {
+        "id": 5,
+        "question": "What is a loop?",
+        "answer": "A loop repeats a block of code.",
+        "keywords": ["loop", "repeat", "iteration"]
+    },
+    {
+        "id": 6,
+        "question": "What is Git?",
+        "answer": "Git is a version control system.",
+        "keywords": ["git", "version", "control"]
+    },
+    {
+        "id": 7,
+        "question": "What is GitHub?",
+        "answer": "GitHub is a platform for hosting Git repositories.",
+        "keywords": ["github", "repository", "hosting"]
+    },
+    {
+        "id": 8,
+        "question": "What is Linux?",
+        "answer": "Linux is an open-source operating system.",
+        "keywords": ["linux", "operating", "system"]
+    },
+    {
+        "id": 9,
+        "question": "What is a terminal?",
+        "answer": "A terminal is a text-based interface for interacting with a computer.",
+        "keywords": ["terminal", "command", "interface"]
+    },
+    {
+        "id": 10,
+        "question": "What is a JSON file?",
+        "answer": "JSON is a format for storing and exchanging structured data.",
+        "keywords": ["json", "data", "format"]
+    }
+]
